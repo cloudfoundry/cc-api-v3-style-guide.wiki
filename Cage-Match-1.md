@@ -6,7 +6,7 @@
 - [ ] Query Param Lists
 - [ ] Status Codes Proposal
 - [x] Relationships Proposal
-- [ ] Including Related Resources Proposal
+- [x] Including Related Resources Proposal
 - [ ] Asynchronicity Proposal
 
 ## Minutes
@@ -18,6 +18,7 @@
   1. Writable that applies now: `name`
   1. Writable that applies after action: `environment_variables`
 1. Discussion about relationships
+1. Discussion about including related resources
 
 ## Results
 1. Concrete Examples: The team has decided to use concrete examples throughout the document. Instead of things like `resource.sub_resource`, we should talk about things like `space.app`.
