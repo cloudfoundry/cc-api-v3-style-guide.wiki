@@ -14,3 +14,4 @@
 
 ## Action Items
 * Figure out how to do common CLI commands via the v3 APIs. We should avoid making special summary endpoints wherever possible.
+* Research eventually consistent APIs
