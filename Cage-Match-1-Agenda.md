@@ -1,0 +1,8 @@
+- [ ] Concrete Examples
+- [ ] PUT vs PATCH
+- [ ] PUT vs POST for actions
+- [ ] Query Param Lists
+- [ ] Status Codes Proposal
+- [ ] Relationships Proposal
+- [ ] Including Related Resources Proposal
+- [ ] Asynchronicity Proposal
