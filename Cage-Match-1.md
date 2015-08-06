@@ -1,8 +1,8 @@
 # Cage Match 1
 ## Agenda
-- [X] Concrete Examples
-- [ ] PUT vs PATCH
-- [ ] PUT vs POST for actions
+- [x] Concrete Examples
+- [x] PUT vs PATCH
+- [x] PUT vs POST for actions
 - [ ] Query Param Lists
 - [ ] Status Codes Proposal
 - [ ] Relationships Proposal
