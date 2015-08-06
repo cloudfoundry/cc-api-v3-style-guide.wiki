@@ -20,6 +20,7 @@
 
 ## Results
 1. Concrete Examples: The team has decided to use concrete examples throughout the document. Instead of things like `resource.sub_resource`, we should talk about things like `space.app`.
+1. PUT seems reasonable for actions, as long as it is the only use for PUT and well documented. PATCH should be the only way to update fields on resources. (In a parallel universe, POST /actions/start might also work) 
 
 ## Action Items
 * Figure out how to do common CLI commands via the v3 APIs. We should avoid making special summary endpoints wherever possible.
