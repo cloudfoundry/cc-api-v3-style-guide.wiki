@@ -9,6 +9,15 @@
 - [ ] Including Related Resources Proposal
 - [ ] Asynchronicity Proposal
 
+## Minutes
+1. Concrete examples
+1. PATCH vs PUT. Previously PATCH was decided to to handle updating fields and PUT was reserved for special case, RPC-style action endpoints.
+1. Discussion about how to handle fields on app resource. Fields are divided into multiple different categories:
+  1. Read only: `created_at`
+  1. Read only that are updatable by an action: `desired_state`
+  1. Writable that applies now: `name`
+  1. Writable that applies after action: `environment_variables`
+
 ## Results
 1. Concrete Examples: The team has decided to use concrete examples throughout the document. Instead of things like `resource.sub_resource`, we should talk about things like `space.app`.
 
