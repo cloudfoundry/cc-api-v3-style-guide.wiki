@@ -1,6 +1,7 @@
 # Cage Match 1
 ## Agenda
 - [ ] Query Param Lists
+- [ ] Including Related Resources Proposal
 - [ ] Status Codes Proposal
 - [ ] Asynchronicity Proposal
 
