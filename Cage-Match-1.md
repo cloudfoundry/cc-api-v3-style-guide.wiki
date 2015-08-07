@@ -19,6 +19,8 @@
   1. Writable that applies after action: `environment_variables`
 1. Discussion about relationships
 1. Discussion about including related resources
+  1. How do we handle pagination?
+  1. How do we handle query lists?
 
 ## Results
 1. Concrete Examples: The team has decided to use concrete examples throughout the document. Instead of things like `resource.sub_resource`, we should talk about things like `space.app`.
