@@ -25,7 +25,7 @@
 1. PUT seems reasonable for actions, as long as it is the only use for PUT and well documented. PATCH should be the only way to update fields on resources. (In a parallel universe, POST /actions/start might also work)
   1. PATCH should never affect the runtime. Instead, actions.
 1. For relationships proposal: People like A. `_relationships` > `relationships`. Zach is mildly upset aesthetically.
-1. Jury is still out for including related resources
+1. Jury is still out for including related resources. Slight preference for A?
 
 ## Action Items
 * Figure out how to do common CLI commands via the v3 APIs. We should avoid making special summary endpoints wherever possible.
