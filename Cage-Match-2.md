@@ -17,6 +17,8 @@
     * *Concerns*: We may not actually be worried about name collisions. Adds unnecessary layers.
   * Proposal C: People like the flatness. Saves on duplication/ bandwidth.
     * *Concerns*: Normalization makes things harder for clients. Complicated.
+
+
 ## Action Items
 * Explore how common HTTP clients send lists.
 * Figure out pagination for relationships/ included resources.
