@@ -20,7 +20,8 @@
       * Normalization makes things harder for clients.
       * Complicated.
       * We still have to figure out how to "glue" the normalized resources together.
-1. Discussed pagination of subresources/ relationships. Maybe cut off after 20/50 and return nothing with link to paginated endpoint? Mechanics uncertain.
+  * Proposal D: Prefix all resources with "_" to prevent namespace issues. Might be a bit weird, but more concise than B
+1. Discussed pagination of subresources/ relationships. Maybe cut off after 20/50 and return nothing with link to paginated endpoint? Mechanics uncertain. Not sure how common pagination will be needed if we limit including resources to reasonable endpoints.
 
 ## Action Items
 * [G] Explore how common HTTP clients send lists.
