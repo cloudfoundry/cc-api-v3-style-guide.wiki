@@ -2,7 +2,7 @@
 ## Agenda
 - [x] Query Param Lists
 - [x] Including Related Resources Proposal
-- [ ] Status Codes Proposal
+- [ ] Errors Proposal
 - [ ] Asynchronicity Proposal
 - [ ] Misc Issues
 
@@ -15,12 +15,13 @@
     * *Concerns*: Name collisions
   * Proposal B: Saves us from collisions
     * *Concerns*: We may not actually be worried about name collisions. Adds unnecessary layers.
-  * Proposal C: People like the flatness. Saves on duplication/ bandwidth.
+  * Proposal C: Like the flatness. Saves on duplication/ bandwidth.
     * *Concerns*: 
       * Normalization makes things harder for clients.
       * Complicated.
       * We still have to figure out how to "glue" the normalized resources together.
   * Proposal D: Prefix all resources with "_" to prevent namespace issues. Might be a bit weird, but more concise than B
+  * **Result:** C, assuming we can figure out the glue.
 1. Discussed pagination of subresources/ relationships. Maybe cut off after 20/50 and return nothing with link to paginated endpoint? Mechanics uncertain. Not sure how common pagination will be needed if we limit including resources to reasonable endpoints.
 
 ## Action Items
