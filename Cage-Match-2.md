@@ -20,8 +20,8 @@
       * Normalization makes things harder for clients.
       * Complicated.
       * We still have to figure out how to "glue" the normalized resources together.
-
+1. Discussed pagination of subresources/ relationships. Maybe cut off after 20/50 and return nothing with link to paginated endpoint? Mechanics uncertain.
 
 ## Action Items
-* Explore how common HTTP clients send lists.
-* Figure out pagination for relationships/ included resources.
+* [G] Explore how common HTTP clients send lists.
+* [Z] Figure out pagination for relationships/ included resources.
