@@ -4,6 +4,7 @@
 - [ ] Including Related Resources Proposal
 - [ ] Status Codes Proposal
 - [ ] Asynchronicity Proposal
+- [ ] Misc Issues
 
 ## Minutes
 1. Seconds
