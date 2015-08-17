@@ -1,7 +1,8 @@
 # Cage Match 3
 ## Agenda
 - [ ] Asynchronicity Proposal
-- [ ] Misc Issues
+- [ ] Review Issues
+- [ ] Roadmap
 
 ## Minutes
 1. Foo
