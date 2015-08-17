@@ -15,6 +15,7 @@
       * People like partial resources. Especially since it includes `_links` etc.
       * *Concerns*: How to handle errors.
   * Maybe there is not a single async solution for all endpoints. There may need to be different solutions for different types of resources/ different timescales.
+  * **Result:** Where it makes sense, use 202 with skeletal objects and jobs.
 
 ## Action Items
 * Bar
