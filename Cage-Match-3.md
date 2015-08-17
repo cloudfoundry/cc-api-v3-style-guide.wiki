@@ -1,6 +1,6 @@
 # Cage Match 3
 ## Agenda
-- [ ] Asynchronicity Proposal
+- [X] Asynchronicity Proposal
 - [ ] Review Issues
 - [ ] Roadmap
 
@@ -9,6 +9,7 @@
   * Discussion about whether there should be polling jobs or state fields.
     1. Polling Jobs: Single resource to poll with fields about async job progress.
       * Fast polls, without loading whole resource. Jobs already exist.
+      * Possible to return a skeletal body in 202 response
       * *Concerns*: Separate resource/ overhead
     1. State Fields on Resource: State field on all async resources that updates.
       * People like partial resources. Especially since it includes `_links` etc.
