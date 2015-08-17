@@ -16,6 +16,4 @@
       * *Concerns*: How to handle errors.
   * Maybe there is not a single async solution for all endpoints. There may need to be different solutions for different types of resources/ different timescales.
   * **Result:** Where it makes sense, use 202 with skeletal objects and jobs.
-
-## Action Items
-* Bar
+1. `guid` vs `id` - Zach likes `id` because it is shorter. Dieu likes `guid` because it is harder to confuse with other ideas of "identity".
